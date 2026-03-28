@@ -6,7 +6,7 @@ function Hero() {
       <div className="hero__content">
         <p className="hero__eyebrow">Software Developer</p>
         <h1 className="hero__title">
-          Hi, I&apos;m <span className="accent-text">AHYANKUYE Gad</span>
+          Hi, I&apos;m <span className="accent-text">AHOYANKUYE Gad</span>
         </h1>
         <p className="hero__subtitle">
           I build fast, modern web applications with clean code, great user
